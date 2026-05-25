@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Chaerul Alwi Gibran — Junior Network Engineer</title>
+<meta name="description" content="Chaerul Alwi Gibran | Junior Network Engineer | Bogor"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --blue:    #1a56db;
+  --blue2:   #2563eb;
+  --blue3:   #3b82f6;
+  --bluelt:  #dbeafe;
+  --bluexlt: #eff6ff;
+  --white:   #ffffff;
+  --gray1:   #f8fafc;
+  --gray2:   #e2e8f0;
+  --gray3:   #94a3b8;
+  --gray4:   #475569;
+  --gray5:   #1e293b;
+  --gold:    #c9a84c;
+  --gold2:   #f0c060;
+  --text1:   #0a1628;
+  --text2:   #334155;
+  --text3:   #64748b;
+  --radius:  4px;
+  --radius2: 8px;
+  --shadow:  0 1px 3px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06);
+  --shadow2: 0 8px 32px rgba(10,22,40,.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--white);
+  color: var(--text1);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--gray1); }
+::-webkit-scrollbar-thumb { background: var(--blue2); border-radius: 4px; }
+
+/* ── TOPBAR ── */
+#topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray2);
+  transition: box-shadow .3s;
+}
+#topbar.scrolled { box-shadow: var(--shadow2); }
+.topbar-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 40px; height: 68px;
+}
+.topbar-logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700; font-size: 20px;
+  color: var(--navy);
+  letter-spacing: -.3px;
+}
+.topbar-logo span { color: var(--blue2); }
+nav { display: flex; align-items: center; gap: 4px; }
+nav a {
+  font-size: 13.5px; font-weight: 500;
+  color: var(--text2);
+  padding: 6px 14px; border-radius: var(--radius);
+  text-decoration: none;
+  transition: color .2s, background .2s;
+}
+nav a:hover { color: var(--blue2); background: var(--bluexlt); }
+nav a.active { color: var(--blue2); }
+.topbar-cta {
+  background: var(--blue2); color: var(--white) !important;
+  padding: 8px 20px !important;
+  border-radius: var(--radius2) !important;
+  font-weight: 600 !important;
+  transition: background .2s !important;
+}
+.topbar-cta:hover { background: var(--navy) !important; color: var(--white) !important; }
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  background: var(--navy);
+  display: flex; align-items: center;
+  position: relative; overflow: hidden;
+  padding-top: 68px;
+}
+.hero-bg-lines {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(26,86,219,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,86,219,.08) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-bg-glow {
+  position: absolute;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(37,99,235,.18) 0%, transparent 70%);
+  top: -200px; right: -150px;
+  pointer-events: none;
+}
+.hero-bg-glow2 {
+  position: absolute;
+  width: 400px; height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,.1) 0%, transparent 70%);
+  bottom: 0; left: 100px;
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1200px; margin: 0 auto; padding: 80px 40px;
+  display: grid; grid-template-columns: 1fr 420px; gap: 80px; align-items: center;
+  position: relative; z-index: 2; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.hero-eyebrow::before {
+  content: ''; display: block;
+  width: 32px; height: 1px; background: var(--gold);
+}
+.hero-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+.hero-name span { color: var(--blue3); }
+.hero-role {
+  font-size: 16px; font-weight: 400;
+  color: rgba(255,255,255,.65);
+  margin-bottom: 28px;
+  display: flex; align-items: center; gap: 12px;
+}
+.hero-role strong { color: rgba(255,255,255,.9); font-weight: 600; }
+.hero-role .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--blue3); }
+.hero-desc {
+  font-size: 15.5px; line-height: 1.75;
+  color: rgba(255,255,255,.6);
+  max-width: 540px;
+  margin-bottom: 40px;
+}
+.hero-stats {
+  display: flex; gap: 40px;
+  margin-bottom: 44px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+}
+.hero-stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px; font-weight: 700;
+  color: var(--white); line-height: 1;
+}
+.hero-stat-label {
+  font-size: 12px; color: rgba(255,255,255,.45);
+  margin-top: 4px; letter-spacing: .5px;
+}
+.hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--blue2); color: var(--white);
+  padding: 13px 28px; border-radius: var(--radius2);
+  font-weight: 600; font-size: 14px;
+  text-decoration: none;
+  transition: background .2s, transform .2s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-primary:hover { background: var(--blue3); transform: translateY(-2px); }
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.25); color: var(--white);
+  padding: 13px 28px; border-radius: var(--radius2);
+  font-weight: 500; font-size: 14px;
+  text-decoration: none;
+  transition: border-color .2s, background .2s, transform .2s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-outline:hover { border-color: var(--blue3); background: rgba(59,130,246,.1); transform: translateY(-2px); }
+
+/* Hero Card */
+.hero-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 16px;
+  padding: 36px;
+  backdrop-filter: blur(8px);
+}
+.hero-card-top {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.hero-avatar {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue2), var(--navy2));
+  border: 2px solid rgba(255,255,255,.15);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; font-weight: 700; color: var(--white);
+}
+.hero-card-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px; font-weight: 600; color: var(--white);
+}
+.hero-card-title {
+  font-size: 12px; color: rgba(255,255,255,.45);
+  font-family: 'DM Mono', monospace;
+  margin-top: 2px;
+}
+.status-dot {
+  margin-left: auto;
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; color: #4ade80;
+}
+.status-dot::before {
+  content: ''; width: 7px; height: 7px; border-radius: 50%;
+  background: #4ade80;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+
+.hero-card-section { margin-bottom: 20px; }
+.hero-card-label {
+  font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: rgba(255,255,255,.3); font-family: 'DM Mono', monospace;
+  margin-bottom: 10px;
+}
+.cert-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.cert-badge {
+  font-size: 11px; font-weight: 600;
+  padding: 5px 12px; border-radius: 4px;
+  font-family: 'DM Mono', monospace;
+}
+.cert-badge.cisco { background: rgba(26,86,219,.25); color: #93c5fd; border: 1px solid rgba(59,130,246,.3); }
+.cert-badge.mikrotik { background: rgba(201,168,76,.15); color: var(--gold2); border: 1px solid rgba(201,168,76,.3); }
+.hero-card-contact { display: flex; flex-direction: column; gap: 8px; }
+.hc-row {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 12.5px; color: rgba(255,255,255,.55);
+}
+.hc-row svg { opacity: .5; flex-shrink: 0; }
+.hc-row a { color: rgba(255,255,255,.55); text-decoration: none; }
+.hc-row a:hover { color: var(--blue3); }
+
+/* ── SECTION COMMON ── */
+section { padding: 100px 0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+.section-label {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--blue2);
+  margin-bottom: 16px;
+}
+.section-label::after {
+  content: ''; display: block;
+  width: 40px; height: 1px; background: var(--blue2); opacity: .4;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700; line-height: 1.1;
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+.section-title span { color: var(--blue2); }
+.section-sub {
+  font-size: 16px; color: var(--text3);
+  max-width: 560px; line-height: 1.7;
+  margin-bottom: 56px;
+}
+
+/* ── ABOUT ── */
+#about { background: var(--gray1); }
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;
+}
+.about-text p {
+  font-size: 15.5px; color: var(--text2); line-height: 1.8;
+  margin-bottom: 20px;
+}
+.about-text p strong { color: var(--navy); font-weight: 600; }
+.about-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.about-pill {
+  font-size: 12.5px; font-weight: 500;
+  padding: 6px 16px; border-radius: 100px;
+  background: var(--white);
+  border: 1px solid var(--gray2);
+  color: var(--text2);
+}
+.about-right {}
+.about-edu {
+  background: var(--white);
+  border: 1px solid var(--gray2);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+.edu-label {
+  font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--blue2); font-family: 'DM Mono', monospace;
+  margin-bottom: 12px;
+}
+.edu-school {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; font-weight: 700; color: var(--navy);
+  margin-bottom: 4px;
+}
+.edu-prog { font-size: 14px; color: var(--text3); }
+.edu-year {
+  display: inline-block; margin-top: 12px;
+  font-size: 12px; font-family: 'DM Mono', monospace;
+  color: var(--blue2);
+  background: var(--bluexlt);
+  padding: 4px 12px; border-radius: 4px;
+}
+.about-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.about-info-item {
+  background: var(--white);
+  border: 1px solid var(--gray2);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+.ai-label { font-size: 11px; color: var(--text3); margin-bottom: 4px; letter-spacing: .5px; }
+.ai-val { font-size: 14px; font-weight: 600; color: var(--navy); }
+
+/* ── EXPERIENCE ── */
+#experience { background: var(--white); }
+.exp-grid { display: grid; gap: 0; }
+.exp-row {
+  display: grid; grid-template-columns: 200px 1fr;
+  gap: 0; border-bottom: 1px solid var(--gray2);
+  padding: 40px 0;
+  transition: background .2s;
+}
+.exp-row:first-child { border-top: 1px solid var(--gray2); }
+.exp-row:hover { background: var(--bluexlt); margin: 0 -40px; padding-left: 40px; padding-right: 40px; border-radius: 4px; }
+.exp-left { padding-right: 40px; padding-top: 4px; }
+.exp-date { font-size: 12px; font-family: 'DM Mono', monospace; color: var(--text3); margin-bottom: 6px; }
+.exp-org {
+  font-size: 13px; font-weight: 600; color: var(--blue2);
+  line-height: 1.4;
+}
+.exp-title { font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 10px; font-family: 'Playfair Display', serif; }
+.exp-desc { font-size: 14.5px; color: var(--text2); line-height: 1.7; margin-bottom: 14px; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.exp-tag {
+  font-size: 11.5px; font-family: 'DM Mono', monospace;
+  padding: 3px 10px; border-radius: 3px;
+  background: var(--bluexlt); color: var(--blue2);
+  border: 1px solid var(--bluelt);
+}
+
+/* ── PROJECTS ── */
+#projects { background: var(--gray1); }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.proj-card {
+  background: var(--white);
+  border: 1px solid var(--gray2);
+  border-radius: 12px;
+  padding: 32px;
+  transition: box-shadow .25s, transform .25s, border-color .25s;
+  display: flex; flex-direction: column;
+}
+.proj-card:hover { box-shadow: var(--shadow2); transform: translateY(-4px); border-color: var(--blue3); }
+.proj-card.featured {
+  grid-column: span 3;
+  display: grid; grid-template-columns: 80px 1fr;
+  gap: 32px; align-items: start;
+}
+.proj-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px; font-weight: 900; color: var(--bluelt);
+  line-height: 1; margin-bottom: 20px;
+}
+.proj-card.featured .proj-num { font-size: 72px; margin-bottom: 0; margin-top: -8px; }
+.proj-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px; font-weight: 700; color: var(--navy);
+  margin-bottom: 10px;
+}
+.proj-desc { font-size: 14px; color: var(--text2); line-height: 1.7; margin-bottom: 16px; flex: 1; }
+.proj-ul { margin-bottom: 16px; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.proj-ul li { font-size: 13.5px; color: var(--text2); display: flex; align-items: flex-start; gap: 8px; }
+.proj-ul li::before { content: '→'; color: var(--blue2); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.proj-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.proj-tag {
+  font-size: 11px; font-family: 'DM Mono', monospace;
+  padding: 3px 9px; border-radius: 3px;
+  background: var(--gray1); color: var(--gray4);
+  border: 1px solid var(--gray2);
+}
+
+/* ── SKILLS ── */
+#skills { background: var(--white); }
+.skills-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.skill-group {
+  background: var(--gray1);
+  border: 1px solid var(--gray2);
+  border-radius: 12px;
+  padding: 32px;
+}
+.skill-group-header {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 24px; padding-bottom: 20px;
+  border-bottom: 1px solid var(--gray2);
+}
+.skill-group-icon {
+  width: 40px; height: 40px; border-radius: 8px;
+  background: var(--bluexlt);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink: 0;
+}
+.skill-group-name { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--navy); }
+.skill-group-sub { font-size: 12px; color: var(--text3); margin-top: 2px; }
+.skill-bars { display: flex; flex-direction: column; gap: 16px; }
+.skill-bar-item {}
+.skill-bar-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.skill-bar-name { font-size: 13.5px; font-weight: 500; color: var(--text2); }
+.skill-bar-pct { font-size: 12px; font-family: 'DM Mono', monospace; color: var(--blue2); font-weight: 600; }
+.skill-bar-track { height: 4px; background: var(--gray2); border-radius: 4px; overflow: hidden; }
+.skill-bar-fill { height: 100%; background: linear-gradient(90deg, var(--blue2), var(--blue3)); border-radius: 4px; width: 0; transition: width 1.2s cubic-bezier(.4,0,.2,1); }
+
+/* ── CERTIFICATES ── */
+#certificates { background: var(--navy); }
+#certificates .section-label { color: var(--gold); }
+#certificates .section-label::after { background: var(--gold); }
+#certificates .section-title { color: var(--white); }
+#certificates .section-title span { color: var(--blue3); }
+#certificates .section-sub { color: rgba(255,255,255,.5); }
+.certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cert-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 12px;
+  padding: 28px;
+  transition: border-color .25s, background .25s;
+}
+.cert-card:hover { border-color: rgba(59,130,246,.5); background: rgba(255,255,255,.07); }
+.cert-issuer-row { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.cert-issuer-badge {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  padding: 4px 10px; border-radius: 3px;
+  font-family: 'DM Mono', monospace; text-transform: uppercase;
+}
+.cert-issuer-badge.cisco { background: rgba(26,86,219,.3); color: #93c5fd; }
+.cert-issuer-badge.mikrotik { background: rgba(201,168,76,.2); color: var(--gold2); }
+.cert-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 700; color: var(--white);
+  margin-bottom: 6px;
+}
+.cert-fullname { font-size: 13px; color: rgba(255,255,255,.5); margin-bottom: 16px; }
+.cert-subcerts { font-size: 12px; color: rgba(255,255,255,.4); line-height: 1.8; margin-bottom: 16px; }
+.cert-id-row {
+  padding-top: 16px; border-top: 1px solid rgba(255,255,255,.08);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.cert-id-label { font-size: 10px; color: rgba(255,255,255,.3); letter-spacing: 1px; text-transform: uppercase; font-family: 'DM Mono', monospace; }
+.cert-id-num { font-size: 12px; font-family: 'DM Mono', monospace; color: var(--gold2); font-weight: 500; }
+.cert-verify-link {
+  font-size: 12px; color: var(--blue3); text-decoration: none;
+  font-weight: 600; letter-spacing: .5px;
+}
+.cert-verify-link:hover { color: var(--white); }
+
+/* ── CONTACT ── */
+#contact { background: var(--gray1); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.contact-left {}
+.contact-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 700; line-height: 1.2;
+  color: var(--navy); margin-bottom: 16px;
+}
+.contact-headline span { color: var(--blue2); }
+.contact-intro { font-size: 15px; color: var(--text3); line-height: 1.75; margin-bottom: 36px; }
+.contact-channels { display: flex; flex-direction: column; gap: 12px; }
+.contact-ch {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--white); border: 1px solid var(--gray2);
+  border-radius: 10px; padding: 16px 20px;
+  text-decoration: none;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.contact-ch:hover { border-color: var(--blue2); box-shadow: 0 4px 16px rgba(37,99,235,.12); transform: translateX(4px); }
+.contact-ch-icon {
+  width: 40px; height: 40px; border-radius: 8px;
+  background: var(--bluexlt);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; color: var(--blue2);
+}
+.contact-ch-type { font-size: 11px; color: var(--text3); font-weight: 500; display: block; margin-bottom: 2px; }
+.contact-ch-val { font-size: 14px; font-weight: 600; color: var(--navy); }
+.contact-ch-arrow { margin-left: auto; color: var(--blue2); font-size: 18px; font-weight: 300; }
+.contact-right {
+  background: var(--navy);
+  border-radius: 16px; padding: 40px;
+  color: var(--white);
+}
+.contact-form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 700;
+  margin-bottom: 6px;
+}
+.contact-form-sub { font-size: 13.5px; color: rgba(255,255,255,.5); margin-bottom: 28px; }
+.form-group { margin-bottom: 18px; }
+.form-label { font-size: 12px; font-weight: 600; color: rgba(255,255,255,.5); letter-spacing: .5px; display: block; margin-bottom: 8px; text-transform: uppercase; }
+.form-input {
+  width: 100%; padding: 12px 16px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 8px; color: var(--white);
+  font-family: 'DM Sans', sans-serif; font-size: 14px;
+  outline: none; transition: border-color .2s;
+}
+.form-input::placeholder { color: rgba(255,255,255,.25); }
+.form-input:focus { border-color: var(--blue3); }
+textarea.form-input { resize: vertical; min-height: 100px; }
+.form-btn {
+  width: 100%; padding: 14px;
+  background: var(--blue2); color: var(--white);
+  border: none; border-radius: 8px;
+  font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600;
+  cursor: pointer; transition: background .2s;
+  margin-top: 8px;
+}
+.form-btn:hover { background: var(--blue3); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--navy);
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 40px 0;
+}
+.footer-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 40px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; font-weight: 700; color: var(--white);
+}
+.footer-logo span { color: var(--blue3); }
+.footer-copy { font-size: 12.5px; color: rgba(255,255,255,.3); }
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { font-size: 12.5px; color: rgba(255,255,255,.35); text-decoration: none; transition: color .2s; }
+.footer-links a:hover { color: var(--blue3); }
+
+/* ── DIVIDER ── */
+.divider {
+  height: 1px; background: var(--gray2); max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── REVEAL ANIMATION ── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-d1 { transition-delay: .12s !important; }
+.reveal-d2 { transition-delay: .24s !important; }
+.reveal-d3 { transition-delay: .36s !important; }
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+  .hero-card { display: none; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .proj-card.featured { grid-column: span 1; grid-template-columns: 1fr; }
+  .skills-layout { grid-template-columns: 1fr; }
+  .certs-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-inner { flex-direction: column; gap: 16px; text-align: center; }
+}
+@media(max-width:640px) {
+  .topbar-inner { padding: 0 20px; }
+  nav { display: none; }
+  .hero-inner { padding: 60px 20px; }
+  .container { padding: 0 20px; }
+  section { padding: 70px 0; }
+  .exp-row { grid-template-columns: 1fr; gap: 12px; }
+  .exp-left { padding-right: 0; padding-bottom: 4px; border-bottom: 1px solid var(--gray2); margin-bottom: 16px; }
+  .certs-grid { grid-template-columns: 1fr; }
+  .about-info-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header id="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-logo">Chaerul Alwi Gibran<span>.</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact" class="topbar-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-lines"></div>
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Junior Network Engineer</div>
+      <h1 class="hero-name">Chaerul Alwi <span>Gibran</span></h1>
+      <p class="hero-role">
+        <strong>Bogor, Indonesia</strong>
+        <span class="dot"></span>
+        <span>Open to Opportunities</span>
+      </p>
+      <p class="hero-desc">An active Network Engineering student with a solid understanding of routing and switching, IP addressing, subnetting, and router/switch configuration. Experienced as a certified MikroTik and Cisco trainer at multiple vocational high schools.</p>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">3</div>
+          <div class="hero-stat-label">Schools Trained</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">5</div>
+          <div class="hero-stat-label">Certifications</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">3</div>
+          <div class="hero-stat-label">Projects & Works</div>
+        </div>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get in Touch →</a>
+        <a href="https://www.linkedin.com/in/chaerul-alwi-gibran-b41312336" class="btn-outline" target="_blank">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-top">
+        <div class="hero-avatar">CAG</div>
+        <div>
+          <div class="hero-card-name">Chaerul Alwi Gibran</div>
+          <div class="hero-card-title">// junior.network.engineer</div>
+        </div>
+        <div class="status-dot">Available</div>
+      </div>
+      <div class="hero-card-section">
+        <div class="hero-card-label">Certifications</div>
+        <div class="cert-badges">
+          <span class="cert-badge cisco">CCNA</span>
+          <span class="cert-badge mikrotik">MTCNA</span>
+          <span class="cert-badge mikrotik">MTCRE</span>
+          <span class="cert-badge cisco">CCNP</span>
+        </div>
+      </div>
+      <div class="hero-card-section">
+        <div class="hero-card-label">Contact</div>
+        <div class="hero-card-contact">
+          <div class="hc-row">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            <a href="mailto:chaerulalwigibran@gmail.com">chaerulalwigibran@gmail.com</a>
+          </div>
+          <div class="hc-row">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.8 19.79 19.79 0 01.06 2.22 2 2 0 012.04 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.22 6.22l1.27-1.28a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>+62 852-1015-9411</span>
+          </div>
+          <div class="hc-row">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <a href="https://www.linkedin.com/in/chaerul-alwi-gibran-b41312336" target="_blank">Chaerul Alwi Gibran</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title reveal">Who I <span>Am</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="reveal">I am <strong>Chaerul Alwi Gibran</strong>, a Junior Network Engineer based in <strong>Bogor, Indonesia</strong>. Currently pursuing my education at <strong>IDN Boarding School – TKJ</strong>, with an expected graduation in June 2027.</p>
+        <p class="reveal reveal-d1">I have a solid understanding of fundamental networking concepts — routing and switching, IP addressing, subnetting, and router/switch configuration. I have completed a medium-scale network simulation project involving the implementation of static and dynamic routing protocols.</p>
+        <p class="reveal reveal-d2">Alongside my studies, I actively serve as a <strong>MikroTik and Cisco Trainer</strong> at multiple vocational high schools across Indonesia, delivering practical, structured networking education to hundreds of students.</p>
+        <div class="about-pills reveal reveal-d3">
+          <span class="about-pill">Routing & Switching</span>
+          <span class="about-pill">MikroTik Training</span>
+          <span class="about-pill">Cisco Training</span>
+          <span class="about-pill">Network Security</span>
+          <span class="about-pill">Network Simulation</span>
+        </div>
+      </div>
+      <div class="about-right reveal reveal-d1">
+        <div class="about-edu">
+          <div class="edu-label">Education</div>
+          <div class="edu-school">IDN Boarding School</div>
+          <div class="edu-prog">Teknik Komputer dan Jaringan (TKJ)</div>
+          <div class="edu-year">July 2024 – June 2027 (Expected)</div>
+        </div>
+        <div class="about-info-grid">
+          <div class="about-info-item">
+            <div class="ai-label">Location</div>
+            <div class="ai-val">Bogor, Indonesia</div>
+          </div>
+          <div class="about-info-item">
+            <div class="ai-label">Phone</div>
+            <div class="ai-val">+62 852-1015-9411</div>
+          </div>
+          <div class="about-info-item">
+            <div class="ai-label">Email</div>
+            <div class="ai-val" style="font-size:12px;">chaerulalwigibran@gmail.com</div>
+          </div>
+          <div class="about-info-item">
+            <div class="ai-label">Status</div>
+            <div class="ai-val" style="color:var(--blue2);">Open to Work</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label">Experience</div>
+    <h2 class="section-title reveal">Teaching &amp; <span>Training</span></h2>
+    <p class="section-sub reveal">Hands-on experience training vocational high school students across Indonesia in MikroTik and Cisco networking.</p>
+    <div class="exp-grid">
+
+      <div class="exp-row reveal">
+        <div class="exp-left">
+          <div class="exp-date">Ongoing</div>
+          <div class="exp-org">SMKN Bandar Lampung 01</div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-title">MikroTik Trainer | MTCNA</div>
+          <div class="exp-desc">Teaching Vocational High School students about MikroTik, covering Network Fundamentals, MTCNA, and MTCRE materials with practical hands-on configuration sessions.</div>
+          <div class="exp-tags">
+            <span class="exp-tag">MikroTik</span>
+            <span class="exp-tag">MTCNA</span>
+            <span class="exp-tag">MTCRE</span>
+            <span class="exp-tag">Network Fundamentals</span>
+            <span class="exp-tag">RouterOS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-row reveal reveal-d1">
+        <div class="exp-left">
+          <div class="exp-date">Ongoing</div>
+          <div class="exp-org">SMK Tut Wuri Handayani</div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-title">MikroTik Trainer | MTCNA</div>
+          <div class="exp-desc">Teaching Vocational High School students about MikroTik, covering Network Fundamentals, MTCNA, and MTCRE materials with practical hands-on configuration sessions.</div>
+          <div class="exp-tags">
+            <span class="exp-tag">MikroTik</span>
+            <span class="exp-tag">MTCNA</span>
+            <span class="exp-tag">MTCRE</span>
+            <span class="exp-tag">Network Fundamentals</span>
+            <span class="exp-tag">RouterOS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-row reveal reveal-d2">
+        <div class="exp-left">
+          <div class="exp-date">Ongoing</div>
+          <div class="exp-org">SMKN KBM Karya Bahana Mandiri 01 Bekasi</div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-title">Cisco Trainer | CCNA</div>
+          <div class="exp-desc">Teaching Vocational High School students about Cisco networking using the Cisco Packet Tracer application, covering device configuration, switching, and routing concepts.</div>
+          <div class="exp-tags">
+            <span class="exp-tag">Cisco</span>
+            <span class="exp-tag">CCNA</span>
+            <span class="exp-tag">Packet Tracer</span>
+            <span class="exp-tag">Switching</span>
+            <span class="exp-tag">Routing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-label">Projects & Works</div>
+    <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+    <p class="section-sub reveal">Key projects and works demonstrating networking knowledge and education initiatives.</p>
+    <div class="projects-grid">
+
+      <div class="proj-card featured reveal">
+        <div class="proj-num">01</div>
+        <div>
+          <div class="proj-name">Networking Education Channel (YouTube)</div>
+          <div class="proj-desc">Developing and publishing video tutorials on basic MikroTik configuration and Cisco networking concepts, aimed at vocational high school students and networking beginners.</div>
+          <ul class="proj-ul">
+            <li>MikroTik basic configuration & routing tutorials</li>
+            <li>Cisco networking concepts & VLAN walkthroughs</li>
+            <li>Topics: Routing, VLANs, Firewall basics, and more</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">YouTube</span>
+            <span class="proj-tag">MikroTik</span>
+            <span class="proj-tag">Cisco</span>
+            <span class="proj-tag">VLANs</span>
+            <span class="proj-tag">Firewall</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal reveal-d1">
+        <div class="proj-num">02</div>
+        <div class="proj-name">Networking Training Modules</div>
+        <div class="proj-desc">Compiling and creating structured training materials for MTCNA, MTCRE, and CCNA certifications to serve as a comprehensive guide for vocational high school students.</div>
+        <ul class="proj-ul">
+          <li>Structured modules for MTCNA, MTCRE & CCNA</li>
+          <li>Designed for SMK / vocational students</li>
+          <li>Theory, labs & exam preparation</li>
+        </ul>
+        <div class="proj-tags">
+          <span class="proj-tag">MTCNA</span>
+          <span class="proj-tag">MTCRE</span>
+          <span class="proj-tag">CCNA</span>
+          <span class="proj-tag">Training</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal reveal-d2">
+        <div class="proj-num">03</div>
+        <div class="proj-name">Small-Scale Network Simulation (PNET)</div>
+        <div class="proj-desc">Designing and implementing virtual network topologies that simulate branch offices, including multi-area OSPF configuration, NAT, and ACLs for traffic segmentation.</div>
+        <ul class="proj-ul">
+          <li>Multi-area OSPF configuration</li>
+          <li>NAT & ACLs for traffic segmentation</li>
+          <li>Branch office topology simulation</li>
+        </ul>
+        <div class="proj-tags">
+          <span class="proj-tag">PNET</span>
+          <span class="proj-tag">OSPF</span>
+          <span class="proj-tag">NAT</span>
+          <span class="proj-tag">ACL</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title reveal">Technical <span>Expertise</span></h2>
+    <p class="section-sub reveal">Hard skills from certifications and practical experience, complemented by strong professional soft skills.</p>
+    <div class="skills-layout">
+
+      <div class="skill-group reveal">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🔴</div>
+          <div>
+            <div class="skill-group-name">MTCNA</div>
+            <div class="skill-group-sub">MikroTik Certified Network Associate</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Basic Configuration</span><span class="skill-bar-pct">92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Wireless</span><span class="skill-bar-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Firewall & Network Management</span><span class="skill-bar-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-d1">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🔶</div>
+          <div>
+            <div class="skill-group-name">MTCRE</div>
+            <div class="skill-group-sub">MikroTik Certified Routing Engineer</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Routing</span><span class="skill-bar-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">VLAN</span><span class="skill-bar-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Tunnel</span><span class="skill-bar-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🔵</div>
+          <div>
+            <div class="skill-group-name">CCNA</div>
+            <div class="skill-group-sub">Cisco Certified Network Associate</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Switching & NAT</span><span class="skill-bar-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">EtherChannel & Inter-VLAN</span><span class="skill-bar-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Basic IPv6</span><span class="skill-bar-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-d1">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🟣</div>
+          <div>
+            <div class="skill-group-name">CCNP</div>
+            <div class="skill-group-sub">Cisco Certified Network Professional</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">EIGRP, OSPF, BGP, RIP</span><span class="skill-bar-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">DMVPN</span><span class="skill-bar-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">MPLS</span><span class="skill-bar-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🤝</div>
+          <div>
+            <div class="skill-group-name">Soft Skills</div>
+            <div class="skill-group-sub">Professional & Interpersonal</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Work Ethic & Integrity</span><span class="skill-bar-pct">95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Collaboration & Teamwork</span><span class="skill-bar-pct">90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Time Management</span><span class="skill-bar-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal reveal-d1">
+        <div class="skill-group-header">
+          <div class="skill-group-icon">🧠</div>
+          <div>
+            <div class="skill-group-name">Emotional Intelligence</div>
+            <div class="skill-group-sub">Empathy & Professional Conduct</div>
+          </div>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Empathy in Stressful Situations</span><span class="skill-bar-pct">90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Self-Conduct & Professionalism</span><span class="skill-bar-pct">92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-top"><span class="skill-bar-name">Adaptability</span><span class="skill-bar-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="container">
+    <div class="section-label">Certificates</div>
+    <h2 class="section-title reveal">Verified <span>Credentials</span></h2>
+    <p class="section-sub reveal" style="color:rgba(255,255,255,.5);">Industry-recognized certifications from Cisco and MikroTik.</p>
+    <div class="certs-grid">
+
+      <div class="cert-card reveal">
+        <div class="cert-issuer-row"><span class="cert-issuer-badge cisco">Cisco</span></div>
+        <div class="cert-name">CCNA 200-301</div>
+        <div class="cert-fullname">Cisco Certified Network Associate</div>
+        <div class="cert-subcerts">· Introduction to Networks<br>· Switching, Routing & Wireless Essentials<br>· Enterprise Networking, Security & Automation</div>
+        <div class="cert-id-row">
+          <div>
+            <div class="cert-id-label">Verification ID</div>
+            <div class="cert-id-num">CSCO15010209</div>
+          </div>
+          <a href="https://www.cisco.com/go/verifycertificate" class="cert-verify-link" target="_blank">Verify →</a>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-d1">
+        <div class="cert-issuer-row"><span class="cert-issuer-badge mikrotik">MikroTik</span></div>
+        <div class="cert-name">MTCNA</div>
+        <div class="cert-fullname">MikroTik Certified Network Associate</div>
+        <div class="cert-subcerts">· Basic Configuration · Wireless<br>· Firewall · Routing<br>· Tunnel · Network Management</div>
+        <div class="cert-id-row">
+          <div>
+            <div class="cert-id-label">Verification ID</div>
+            <div class="cert-id-num">2412NA2970</div>
+          </div>
+          <a href="https://mikrotik.com/certificates" class="cert-verify-link" target="_blank">Verify →</a>
+        </div>
+      </div>
+
+      <div class="cert-card reveal reveal-d2">
+        <div class="cert-issuer-row"><span class="cert-issuer-badge mikrotik">MikroTik</span></div>
+        <div class="cert-name">MTCRE</div>
+        <div class="cert-fullname">MikroTik Certified Routing Engineer</div>
+        <div class="cert-subcerts">· Routing · VLAN<br>· Tunnel</div>
+        <div class="cert-id-row">
+          <div>
+            <div class="cert-id-label">Verification ID</div>
+            <div class="cert-id-num">2412RE3123</div>
+          </div>
+          <a href="https://mikrotik.com/certificates" class="cert-verify-link" target="_blank">Verify →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+    <div class="contact-grid">
+      <div class="contact-left">
+        <p class="contact-intro reveal">Feel free to reach out for network training, consultation, or collaboration. I am open to opportunities and always happy to connect.</p>
+        <div class="contact-channels">
+          <a href="https://wa.me/6285210159411" class="contact-ch reveal" target="_blank">
+            <div class="contact-ch-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <span class="contact-ch-type">WhatsApp</span>
+              <span class="contact-ch-val">+62 852-1015-9411</span>
+            </div>
+            <span class="contact-ch-arrow">→</span>
+          </a>
+          <a href="mailto:chaerulalwigibran@gmail.com" class="contact-ch reveal reveal-d1">
+            <div class="contact-ch-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <span class="contact-ch-type">Email</span>
+              <span class="contact-ch-val">chaerulalwigibran@gmail.com</span>
+            </div>
+            <span class="contact-ch-arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/chaerul-alwi-gibran-b41312336" class="contact-ch reveal reveal-d2" target="_blank">
+            <div class="contact-ch-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-ch-type">LinkedIn</span>
+              <span class="contact-ch-val">Chaerul Alwi Gibran</span>
+            </div>
+            <span class="contact-ch-arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right reveal reveal-d1">
+        <div class="contact-form-title">Send a Message</div>
+        <div class="contact-form-sub">I will get back to you as soon as possible.</div>
+        <div class="form-group">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-input" placeholder="Your full name"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="your@email.com"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-input" placeholder="How can I help you?"></textarea>
+        </div>
+        <button class="form-btn" onclick="window.location='mailto:chaerulalwigibran@gmail.com'">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Chaerul Alwi Gibran<span>.</span></div>
+    <div class="footer-copy">© 2025 Chaerul Alwi Gibran. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/chaerul-alwi-gibran-b41312336" target="_blank">LinkedIn</a>
+      <a href="mailto:chaerulalwigibran@gmail.com">Email</a>
+      <a href="https://wa.me/6285210159411" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll shadow on topbar
+const topbar = document.getElementById('topbar');
+window.addEventListener('scroll', () => {
+  topbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// Reveal on scroll
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.12 });
+reveals.forEach(el => observer.observe(el));
+
+// Animate skill bars when visible
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.width = bar.dataset.width + '%';
+      });
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skill-group').forEach(g => barObserver.observe(g));
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('nav a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
